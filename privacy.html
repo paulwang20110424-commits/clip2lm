@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Privacy Policy — Clip2LM</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap nav-inner">
+      <a href="./" class="logo">
+        <span class="logo-mark" aria-hidden="true">C</span>
+        <span>Clip2LM</span>
+      </a>
+      <nav class="nav-links">
+        <a href="./">Home</a>
+        <a href="https://gumroad.com/l/clip2lm-pro" class="btn btn-sm btn-primary" target="_blank" rel="noopener noreferrer">Get Pro</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="section">
+    <article class="wrap prose">
+      <h1>Privacy Policy for Clip2LM</h1>
+      <p class="muted">Last updated: December 7, 2026</p>
+
+      <h2>1. Overview</h2>
+      <p>Clip2LM is designed with a local-first, privacy-first architecture. All webpage reading, Markdown conversion, multi-tab merging, and clip history storage happen strictly locally inside your Chrome browser.</p>
+
+      <h2>2. Data We Store Locally</h2>
+      <ul>
+        <li><strong>User preferences:</strong> Your chosen UI language (English/Chinese), export format preset, cleanup toggles, and optional custom CSS exclusion selectors are saved locally in <code>chrome.storage.local</code>.</li>
+        <li><strong>Local Clip Vault:</strong> Recently clipped Markdown snippets (up to 5 items in Free mode, 50 items in Pro mode) are stored locally in <code>chrome.storage.local</code> so you can quickly re-copy or download them.</li>
+        <li><strong>Pro license status:</strong> If you activate Clip2LM Pro, your Gumroad license key, activation timestamp, and buyer email returned by Gumroad are saved locally in <code>chrome.storage.local</code> to keep Pro features unlocked.</li>
+      </ul>
+
+      <h2>3. Data Transmitted Off-Device</h2>
+      <p><strong>Webpage content &amp; browsing history:</strong> NEVER collected, NEVER logged, and NEVER transmitted to any external server.</p>
+      <p><strong>Pro license verification only:</strong> Only when you explicitly enter a license key and click "Activate Pro", Clip2LM sends your license key and product ID directly to Gumroad's official license verification endpoint (<code>https://api.gumroad.com/v2/licenses/verify</code>) to validate your purchase. See <a href="https://gumroad.com/privacy" target="_blank" rel="noopener noreferrer">Gumroad's Privacy Policy</a>.</p>
+
+      <h2>4. Analytics, Ads &amp; Data Sharing</h2>
+      <p>Clip2LM uses zero third-party analytics, zero trackers, zero cookies, and zero advertising SDKs. We do not sell, rent, or share user data with any third party.</p>
+
+      <h2>5. User Control &amp; Data Deletion</h2>
+      <p>You can delete all locally saved clips at any time via the extension's Vault tab or Settings page ("Clear Local Clip Vault"), deactivate your Pro license key, or revoke optional multi-tab host permissions in one click. Uninstalling Clip2LM removes all locally stored extension data.</p>
+
+      <h2>6. Changes to This Policy</h2>
+      <p>If our privacy practices change, we will update this page and reflect the new date above.</p>
+
+      <h2>7. Contact</h2>
+      <p>Questions about privacy? Open an issue or reach us via our <a href="https://github.com/paulwang20110424-commits/clip2lm/issues" target="_blank" rel="noopener noreferrer">GitHub Support Page</a>.</p>
+    </article>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer-inner">
+      <span>© 2026 Clip2LM</span>
+      <a href="./">Back to Home</a>
+    </div>
+  </footer>
+</body>
+</html>
